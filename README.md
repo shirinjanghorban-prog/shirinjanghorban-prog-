@@ -1,4 +1,4 @@
-# Hi, I'm Shirin 👋
+# Hi, I'm Shirin 
 
 **Supply Chain & Sustainability Data Analyst** | M.Sc. Applied Sustainability Management (SRH Haarlem) | B.Sc. Industrial Engineering
 
