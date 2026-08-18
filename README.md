@@ -1,6 +1,6 @@
 # Hi, I'm Shirin 
 
-**Industrial Engineer | Supply Chain Data Analyst | Sustainability Management | Power BI · Excel · SQL
+Industrial Engineer | Supply Chain Data Analyst | Sustainability Management | Power BI · Excel · SQL
 
 I turn supply chain and procurement data into decisions — with 5+ years of hands-on experience in procurement analytics, ERP (SAP MM), and quality/process engineering, now combined with sustainability-focused data analytics.
 
